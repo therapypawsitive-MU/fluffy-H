@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fluffy Home 🐶</title>
+<style>
+    body {
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        background: linear-gradient(135deg, #a1c4fd, #c2e9fb); /* โทนฟ้าอ่อนเย็น */
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+        margin: 0;
+        padding: 10px;
+        color: #333;
+        box-sizing: border-box;
+    }
+
+    .card {
+        background: #f0f8ff;
+        border-radius: 25px;
+        padding: 40px;
+        max-width: 450px;
+        width: 100%;
+        text-align: center;
+        box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+        transition: transform 0.3s ease;
+    }
+
+    .card:hover {
+        transform: translateY(-5px);
+    }
+
+    .card img {
+        width: 130px;
+        max-width: 40vw; /* ปรับตามหน้าจอ */
+        margin-bottom: 25px;
+    }
+
+    .card h1 {
+        font-size: 2rem;
+        max-font-size: 8vw; /* ปรับตามหน้าจอ */
+        color: #3b5998;
+        margin-bottom: 15px;
+    }
+
+    .card p {
+        font-size: 1.1rem;
+        max-font-size: 5vw;
+        margin-bottom: 20px;
+        color: #555;
+    }
+
+    .card .note {
+        font-size: 0.95rem;
+        max-font-size: 4vw;
+        color: #888;
+    }
+
+    /* Media Query สำหรับมือถือ */
+    @media (max-width: 500px) {
+        .card {
+            padding: 5vw;
+        }
+        .card h1 {
+            font-size: 6vw;
+        }
+        .card p {
+            font-size: 5vw;
+        }
+        .card .note {
+            font-size: 4vw;
+        }
+        .card img {
+            width: 40vw;
+        }
+    }
+</style>
+</head>
+<body>
+<div class="card">
+    <img src="https://cdn-icons-png.flaticon.com/512/616/616408.png" alt="Cute dog">
+    <h1>ยังไม่มีน้องหมาให้ดูตอนนี้ 🐾</h1>
+    <p>น้องหมาใหม่กำลังจะมาเร็วๆ นี้ค่ะ รอติดตามนะ!</p>
+    <p class="note">Fluffy Home - พื้นที่อบอุ่นสำหรับน้องหมา 🏠🐶</p>
+</div>
+</body>
+</html>
